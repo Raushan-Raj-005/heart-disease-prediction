@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Desktop/ml_flow/mlruns/442926655436017016/565cb2cf534c4ec6b71ae266d73b7017/artifacts
+end_time: 1762595797114
+entry_point_name: ''
+experiment_id: '442926655436017016'
+lifecycle_stage: active
+run_id: 565cb2cf534c4ec6b71ae266d73b7017
+run_name: Randomforest_evaluation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762595793613
+status: 3
+tags: []
+user_id: Radhe

@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Desktop/ml_flow/mlruns/442926655436017016/models/m-3c892dcb04384ec58a3e0512ae856151/artifacts
+creation_timestamp: 1764705294966
+experiment_id: '442926655436017016'
+last_updated_timestamp: 1764705297872
+model_id: m-3c892dcb04384ec58a3e0512ae856151
+model_type: null
+name: RandomForest_model
+source_run_id: 1cc58134a61f4d4895e6991369457312
+status: 2
+status_message: null

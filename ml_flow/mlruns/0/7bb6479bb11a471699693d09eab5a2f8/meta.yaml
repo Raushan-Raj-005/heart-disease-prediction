@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/7bb6479bb11a471699693d09eab5a2f8/artifacts
+end_time: 1762595345326
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7bb6479bb11a471699693d09eab5a2f8
+run_name: XGBoost_training
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762595326771
+status: 4
+tags: []
+user_id: Radhe

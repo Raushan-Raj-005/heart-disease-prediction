@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Desktop/ml_flow/mlruns/442926655436017016/8145643f081c469f883b7548ac5b3920/artifacts
+end_time: 1762595800869
+entry_point_name: ''
+experiment_id: '442926655436017016'
+lifecycle_stage: active
+run_id: 8145643f081c469f883b7548ac5b3920
+run_name: Xgboost_evaluation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762595797505
+status: 3
+tags: []
+user_id: Radhe

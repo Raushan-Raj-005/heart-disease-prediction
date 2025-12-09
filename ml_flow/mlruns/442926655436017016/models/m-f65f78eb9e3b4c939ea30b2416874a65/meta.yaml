@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Desktop/ml_flow/mlruns/442926655436017016/models/m-f65f78eb9e3b4c939ea30b2416874a65/artifacts
+creation_timestamp: 1762595783001
+experiment_id: '442926655436017016'
+last_updated_timestamp: 1762595786339
+model_id: m-f65f78eb9e3b4c939ea30b2416874a65
+model_type: null
+name: DecisionTree_model
+source_run_id: 8254ddfdff76455fb4f88632c6182b82
+status: 2
+status_message: null

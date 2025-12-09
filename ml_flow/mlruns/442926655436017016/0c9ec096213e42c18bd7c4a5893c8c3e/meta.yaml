@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Desktop/ml_flow/mlruns/442926655436017016/0c9ec096213e42c18bd7c4a5893c8c3e/artifacts
+end_time: 1764705302186
+entry_point_name: ''
+experiment_id: '442926655436017016'
+lifecycle_stage: active
+run_id: 0c9ec096213e42c18bd7c4a5893c8c3e
+run_name: DecisionTree_training
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764705297920
+status: 3
+tags: []
+user_id: Radhe

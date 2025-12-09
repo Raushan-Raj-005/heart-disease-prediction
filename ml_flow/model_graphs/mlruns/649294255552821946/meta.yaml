@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Desktop/ml_flow/model_graphs/mlruns/649294255552821946
+creation_time: 1762596220365
+experiment_id: '649294255552821946'
+last_update_time: 1762596220365
+lifecycle_stage: active
+name: HeartDiseasePrediction

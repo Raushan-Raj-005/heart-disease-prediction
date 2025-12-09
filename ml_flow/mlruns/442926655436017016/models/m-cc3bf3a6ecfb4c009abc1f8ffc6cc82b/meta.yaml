@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Desktop/ml_flow/mlruns/442926655436017016/models/m-cc3bf3a6ecfb4c009abc1f8ffc6cc82b/artifacts
+creation_timestamp: 1762595770777
+experiment_id: '442926655436017016'
+last_updated_timestamp: 1762595775075
+model_id: m-cc3bf3a6ecfb4c009abc1f8ffc6cc82b
+model_type: null
+name: XGBoost_model
+source_run_id: 1606e69ab05742d8bae782fe2186225f
+status: 2
+status_message: null
